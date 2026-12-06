@@ -5,27 +5,51 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- Primary SEO Meta Tags -->
-    <title>Atuhuriire Stuart | Senior Software Engineer & Mobile Developer</title>
-    <meta name="title" content="Atuhuriire Stuart | Senior Software Engineer & Mobile Developer">
-    <meta name="description" content="Portfolio of Atuhuriire Stuart (StuWave) – Software Engineer based in Kampala, Uganda specializing in Mobile App Development (Flutter, React Native, Kotlin), Web Development, and Cloud Infrastructure.">
-    <meta name="keywords" content="Atuhuriire Stuart, StuWave, Software Engineer Kampala, Mobile App Developer Uganda, Flutter Developer, Kotlin Developer, React Native, Google Cloud Engineer">
+    <title>Atuhuriire Stuart | Web, Mobile & Cloud Software Engineer</title>
+    <meta name="description" content="Atuhuriire Stuart is a software engineer in Kampala, Uganda, building web experiences, mobile apps, and cloud-powered solutions.">
     <meta name="author" content="Atuhuriire Stuart">
+    <meta name="theme-color" content="#0b0f19">
+    <meta name="application-name" content="StuWave">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="StuWave">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="canonical" href="https://stuwave.dev/">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/stuwave-icon-192.png">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PL82MGLCM7"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){window.dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-PL82MGLCM7');
+    </script>
 
     <!-- WhatsApp & Open Graph / Facebook Meta Tags -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="StuWave">
     <meta property="og:url" content="https://stuwave.dev/">
-    <meta property="og:title" content="Atuhuriire Stuart | Senior Software Engineer">
-    <meta property="og:description" content="Building innovative software solutions across mobile, web, and cloud infrastructure. Check out my featured projects and technical expertise.">
+    <meta property="og:title" content="Atuhuriire Stuart | Web, Mobile & Cloud Software Engineer">
+    <meta property="og:description" content="Web experiences, mobile apps, and cloud-powered solutions by Atuhuriire Stuart, a software engineer based in Kampala, Uganda.">
     <meta property="og:image" content="https://stuwave.dev/STUART.jpg">
+    <meta property="og:image:secure_url" content="https://stuwave.dev/STUART.jpg">
     <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="3072">
+    <meta property="og:image:height" content="3222">
+    <meta property="og:image:alt" content="Atuhuriire Stuart, software engineer">
 
     <!-- Twitter / X Meta Tags -->
-    <meta name="twitter:card" content="summary">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@Atuhuriire80831">
-    <meta name="twitter:title" content="Atuhuriire Stuart | Senior Software Engineer">
-    <meta name="twitter:description" content="Building innovative software solutions across mobile, web, and cloud infrastructure.">
+    <meta name="twitter:title" content="Atuhuriire Stuart | Web, Mobile & Cloud Software Engineer">
+    <meta name="twitter:description" content="Web experiences, mobile apps, and cloud-powered solutions by Atuhuriire Stuart in Kampala, Uganda.">
     <meta name="twitter:image" content="https://stuwave.dev/STUART.jpg">
+    <meta name="twitter:image:alt" content="Atuhuriire Stuart, software engineer">
+    <meta name="twitter:creator" content="@Atuhuriire80831">
 
     <!-- Stylesheets & Fonts -->
     <link rel="stylesheet" href="style.css">
@@ -73,13 +97,22 @@
     </script>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header>
         <div class="container header-flex">
-            <div class="logo">StuWave<span>أصلي</span></div>
-            <nav>
+            <a class="logo" href="#home" aria-label="StuWave home">
+                <img src="/assets/brand/stuwave-wordmark-blue-on-white.png" alt="StuWave — Ride the Wave of Innovation" width="3672" height="849">
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav id="primary-navigation" aria-label="Primary navigation">
                 <ul>
                     <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
                     <li><a href="#skills">Skills</a></li>
                     <li><a href="#projects">Projects</a></li>
                     <li><a href="#contact">Contact</a></li>
@@ -88,25 +121,26 @@
         </div>
     </header>
 
-    <section id="home" class="hero">
+    <main id="main-content">
+    <section id="home" class="hero" aria-labelledby="hero-title">
         <div class="container hero-content">
             <span class="greeting-badge">Available for Projects</span>
-            <h1>Atuhuriire Stuart</h1>
-            <h2>Software Engineer & Developer</h2>
-            <p>Building innovative solutions to real-world problems</p>
+            <h1 id="hero-title">Atuhuriire Stuart</h1>
+            <h2>Web, Mobile & Cloud Software Engineer</h2>
+            <p>I help turn ideas into useful digital products, from web experiences to mobile apps and cloud-powered solutions.</p>
             <div class="hero-btns">
-                <a href="#projects" class="btn btn-primary">View My Work</a>
-                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                <a href="#contact" class="btn btn-primary">Discuss a Project</a>
+                <a href="#projects" class="btn btn-secondary">Explore My Work</a>
             </div>
         </div>
         <div class="hero-bg-glow"></div>
     </section>
 
-    <section id="about" class="about">
+    <section id="about" class="about" aria-labelledby="about-title">
         <div class="container">
             <div class="section-title-wrap">
                 <span class="subtitle">Get to know me</span>
-                <h2 class="section-title">About Me</h2>
+                <h2 class="section-title" id="about-title">About Me</h2>
             </div>
             <div class="about-content">
                 <div class="about-img">
@@ -116,44 +150,69 @@
                         <div class="pulse-ring ring-2"></div>
                         
                         <div class="circular-profile-card">
-                            <img src="STUART.jpg" alt="Atuhuriire Stuart - Software Engineer">
+                            <img src="STUART.jpg" alt="Atuhuriire Stuart - Software Engineer" loading="lazy" decoding="async">
                         </div>
                     </div>
                 </div>
                 <div class="about-text">
-                    <p>Hello! I'm Atuhuriire Stuart, a passionate software engineer based in Kampala, Uganda. I specialize in mobile app development for both iOS and Android, web development, Google Cloud services, desktop application development, AI training, and many more technologies as per your request.</p>
-                    <p>With 10 years of experience in the field, I've worked on diverse projects ranging from web development and mobile app development. My approach combines technical expertise with creative problem-solving to deliver high-quality solutions.</p>
-                    <p>When I'm not coding, you can find me thinking of new world problems to solve as I listen to music, and I am also an enthusiastic swimmer.</p>
-                    <a href="#" class="btn btn-primary download-btn"><i class="fas fa-download"></i> Download Resume</a>
+                    <p>I'm a software engineer based in Kampala, Uganda. I build web and mobile applications and work with cloud services, including Google Cloud.</p>
+                    <p>With 10 years of experience, I combine technical expertise with practical problem-solving to deliver reliable digital solutions.</p>
+                    <p>Outside of work, I enjoy listening to music and swimming.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="skills" class="skills">
+    <section id="services" class="services" aria-labelledby="services-title">
+        <div class="container">
+            <div class="section-title-wrap">
+                <span class="subtitle">How I can help</span>
+                <h2 class="section-title" id="services-title">Services</h2>
+            </div>
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="skill-icon" aria-hidden="true"><i class="fas fa-code"></i></div>
+                    <h3>Websites & Web Applications</h3>
+                    <p>Responsive websites and web applications built around your business needs and the people who use them.</p>
+                </article>
+                <article class="service-card">
+                    <div class="skill-icon" aria-hidden="true"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>Mobile Applications</h3>
+                    <p>Mobile app development for iOS and Android using Flutter, React Native, or Kotlin.</p>
+                </article>
+                <article class="service-card">
+                    <div class="skill-icon" aria-hidden="true"><i class="fas fa-cloud"></i></div>
+                    <h3>Cloud & Backend</h3>
+                    <p>Cloud services, APIs, and data solutions using platforms and tools suited to your project.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills" aria-labelledby="skills-title">
         <div class="container">
             <div class="section-title-wrap">
                 <span class="subtitle">My Expertise</span>
-                <h2 class="section-title">Skills & Expertise</h2>
+                <h2 class="section-title" id="skills-title">Tools & Technologies</h2>
             </div>
             <div class="skills-grid">
                 <div class="skill-item">
-                    <div class="skill-icon"><i class="fas fa-code"></i></div>
+                    <div class="skill-icon" aria-hidden="true"><i class="fas fa-code"></i></div>
                     <h3>Web Development</h3>
                     <p>HTML, CSS, JavaScript, React, Node.js</p>
                 </div>
                 <div class="skill-item">
-                    <div class="skill-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <div class="skill-icon" aria-hidden="true"><i class="fas fa-mobile-alt"></i></div>
                     <h3>Mobile Development</h3>
                     <p>React Native, Flutter, Kotlin</p>
                 </div>
                 <div class="skill-item">
-                    <div class="skill-icon"><i class="fas fa-database"></i></div>
+                    <div class="skill-icon" aria-hidden="true"><i class="fas fa-database"></i></div>
                     <h3>Database</h3>
                     <p>MySQL, MongoDB, Firebase, Supabase</p>
                 </div>
                 <div class="skill-item">
-                    <div class="skill-icon"><i class="fas fa-cloud"></i></div>
+                    <div class="skill-icon" aria-hidden="true"><i class="fas fa-cloud"></i></div>
                     <h3>Cloud Services</h3>
                     <p>AWS, Google Cloud, Azure</p>
                 </div>
@@ -161,17 +220,16 @@
         </div>
     </section>
 
-    <section id="projects" class="projects">
+    <section id="projects" class="projects" aria-labelledby="projects-title">
         <div class="container">
             <div class="section-title-wrap">
                 <span class="subtitle">Portfolio Showcase</span>
-                <h2 class="section-title">Featured Projects</h2>
+                <h2 class="section-title" id="projects-title">Featured Projects</h2>
             </div>
             <div class="projects-grid">
-                <!-- Project 1 - Eco-Cycle Game -->
                 <div class="project-card">
                     <div class="project-img-container">
-                        <img src="assets/images/eco-cycle-game.jpg" alt="Eco-Cycle Recycling Game UI" onerror="this.src='https://via.placeholder.com/400x250/10b981/white?text=Eco-Cycle+Game'">
+                        <img src="assets/images/eco-cycle.png" alt="Screenshot of the Eco-Cycle Recycling Game" width="1280" height="800" loading="lazy" decoding="async">
                     </div>
                     <div class="project-info">
                         <h3>Eco-Cycle Recycling Game</h3>
@@ -179,38 +237,44 @@
                         <a href="https://atuhuriire-stuart.github.io/Eco-cycle-game/" target="_blank" rel="noopener noreferrer" class="btn btn-small">Play Game <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
-                <!-- Project 2 -->
                 <div class="project-card">
                     <div class="project-img-container">
-                        <img src="assets/images/project2.jpg" alt="Project 2 Preview" onerror="this.src='https://via.placeholder.com/400x250/3b82f6/white?text=Project+2'">
+                        <img src="assets/images/trailblazer.png" alt="Screenshot of the Trailblazer campaign website" width="1280" height="800" loading="lazy" decoding="async">
                     </div>
                     <div class="project-info">
-                        <h3>Project Title 2</h3>
-                        <p>Brief description of the project and technologies used.</p>
-                        <a href="#" class="btn btn-small">View Project <i class="fas fa-arrow-right"></i></a>
+                        <h3>Trailblazer Campaign Website</h3>
+                        <p>A campaign website built to share campaign information with visitors.</p>
+                        <a href="https://billy-katongole.github.io/Trailblazer-/" target="_blank" rel="noopener noreferrer" class="btn btn-small">Visit Website <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
-            </div>
-            <div class="view-all-container">
-                <a href="projects.html" class="btn btn-secondary">View All Projects</a>
+                <div class="project-card">
+                    <div class="project-img-container">
+                        <img src="assets/images/constraworks.png" alt="Screenshot of the Constraworks furniture website" width="1280" height="800" loading="lazy" decoding="async">
+                    </div>
+                    <div class="project-info">
+                        <h3>Constraworks Furniture Website</h3>
+                        <p>A website for a Ugandan furniture and carpentry business, showcasing custom work, services, and quote requests.</p>
+                        <a href="https://constraworks.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-small">Visit Website <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <section id="contact" class="contact">
+    <section id="contact" class="contact" aria-labelledby="contact-title">
         <div class="container">
             <div class="section-title-wrap">
                 <span class="subtitle">Let's collaborate</span>
-                <h2 class="section-title">Get In Touch</h2>
+                <h2 class="section-title" id="contact-title">Let's Discuss Your Project</h2>
             </div>
             <div class="contact-content">
                 <div class="contact-info">
                     <h3>Contact Information</h3>
-                    <p>Have a project in mind or want to say hello? Drop a message!</p>
+                    <p>Tell me what you have in mind. I’ll follow up to discuss your project and next steps.</p>
                     <div class="info-links">
-                        <p><i class="fas fa-envelope"></i> atuhuriirestuart@gmail.com</p>
-                        <p><i class="fas fa-phone"></i> +256 777 632 491</p>
-                        <p><i class="fas fa-map-marker-alt"></i> Kampala, Uganda</p>
+                        <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:atuhuriirestuart@gmail.com">atuhuriirestuart@gmail.com</a></p>
+                        <p><i class="fas fa-phone" aria-hidden="true"></i> <a href="tel:+256777632491">+256 777 632 491</a></p>
+                        <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Kampala, Uganda</p>
                     </div>
                     <div class="social-links">
                         <a href="https://github.com/Atuhuriire-Stuart" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
@@ -220,23 +284,49 @@
                 </div>
                 <form class="contact-form" action="https://formspree.io/f/xqaqrpwb" method="POST">
                     <div class="form-group">
-                        <input type="text" name="name" placeholder="Your Name" required>
+                        <label for="contact-name">Your name</label>
+                        <input id="contact-name" type="text" name="name" autocomplete="name" required>
                     </div>
                     <div class="form-group">
-                        <input type="email" name="_replyto" placeholder="Your Email" required>
+                        <label for="contact-email">Email address</label>
+                        <input id="contact-email" type="email" name="_replyto" autocomplete="email" required>
                     </div>
                     <div class="form-group">
-                        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                        <label for="project-type">What do you need?</label>
+                        <select id="project-type" name="project_type">
+                            <option value="">Choose a project type (optional)</option>
+                            <option value="Website or web application">Website or web application</option>
+                            <option value="Mobile application">Mobile application</option>
+                            <option value="Cloud or backend solution">Cloud or backend solution</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-message">Project details</label>
+                        <textarea id="contact-message" name="message" rows="5" required></textarea>
                     </div>
                     <button type="submit" class="btn btn-primary">Send Message</button>
                 </form>
             </div>
         </div>
     </section>
+    </main>
+
+    <a class="whatsapp-float" href="https://wa.me/256777632491?text=Hello%20Stuart%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="Chat with Stuart on WhatsApp" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+        <span>Chat on WhatsApp</span>
+    </a>
 
     <footer>
         <div class="container footer-content">
             <p>&copy; <span id="year"></span> Atuhuriire Stuart. All rights reserved.</p>
+            <button class="btn btn-small install-app-button" type="button" hidden>
+                <i class="fas fa-download" aria-hidden="true"></i> Install StuWave
+            </button>
+            <details class="install-help">
+                <summary>Install StuWave on your device</summary>
+                <p>On Android or desktop, use your browser menu and choose “Install app” or “Add to Home Screen.” On iPhone or iPad, open this page in Safari, tap Share, then choose “Add to Home Screen.”</p>
+            </details>
         </div>
     </footer>
 
