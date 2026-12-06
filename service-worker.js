@@ -1,4 +1,4 @@
-const CACHE_NAME = 'stuwave-shell-v6';
+const CACHE_NAME = 'stuwave-shell-v7';
 const APP_SHELL = [
     '/',
     '/index.html',
@@ -13,7 +13,8 @@ const APP_SHELL = [
     '/assets/icons/apple-touch-icon.png',
     '/assets/images/eco-cycle.png',
     '/assets/images/trailblazer.png',
-    '/assets/images/constraworks.png'
+    '/assets/images/constraworks.png',
+    '/assets/images/stuwave-share.png'
 ];
 
 self.addEventListener('install', event => {
